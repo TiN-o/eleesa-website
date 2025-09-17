@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computer and Electrical Department UENR</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="Asserts/ELEESA_LOGO.jpeg" type="image" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="Asserts/ELEESA_LOGO.jpeg" alt="ELEESA Logo" />
+      </div>
+      <div class="department_name">
+        <h1>ELEESA UENR</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#about_us">About</a></li>
+          <li><a href="#contact_us">Contact us</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div class="container">
+        <div class="leftside-bar">
+          <div class="introduction">
+            <h2>
+              Welcome to the Official website for the department of computer and
+              electrical engineering
+            </h2>
+          </div>
+          <div class="slogan">
+            <h3><i>Now in: Pay your departmental dues with ease...</i></h3>
+          </div>
+        </div>
+        <div class="rightside-bar">
+          <div class="rightside_bar_content">
+            <div class="heading">
+              <h2>welcome engineer!</h2>
+              <h3>Please login to pay dues.</h3>
+            </div>
+            <div class="user_form">
+              <form action="#">
+                <label for="username">Name</label>
+                <input
+                  type="text"
+                  id="username"
+                  placeholder="John Doe"
+                  required
+                  maxlength="30"
+                />
+
+                <br />
+                <label for="index_number">Index Number</label>
+                <input
+                  type="text"
+                  id="index_number"
+                  maxlength="10"
+                  placeholder="UEB2390781"
+                  required
+                />
+                <br />
+                <label for="Programme">Programme</label>
+                <select name="Programme" id="Programme">
+                  <option value="another option" selected>Select option</option>
+                  <option value="computer engineering">
+                    BSc. Computer Engineering
+                  </option>
+                  <option value="electrical engineering">
+                    BSc. Electrical Engineering
+                  </option>
+                </select>
+                <br />
+                <label for="user_level">Level</label>
+                <select name="level" id="user_level">
+                  <option value="100" selected>100</option>
+                  <option value="200">200</option>
+                  <option value="300">300</option>
+                  <option value="400">400</option>
+                </select>
+                <br />
+              </form>
+              <div class="remember_user">
+                <label for="remember_me">
+                  <input type="checkbox" id="remember_me">
+                  Remember me
+                </label>
+              </div>
+            </div>
+            <div class="button_submit">
+              <a href="User_dues_payment.html">Login »</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="about_us">
+        <div class="content_container">
+          <h2>about us</h2>
+          <p>
+            The Department of Computer and Electrical Engineering was
+            established a year after the University started to operate in 2012
+            with a Bachelor of Science Degree in Electrical and Electronic
+            Engineering after accreditation has been given by the National
+            Accreditation Board. The various programme in the department
+            provides students with excellent and a quality education that will
+            train them in acquiring Technical, Innovative and deep skills and
+            Knowledge needed by the next generation of highly qualified
+            engineers to solves problems.
+          </p>
+        </div>
+        <div class="aims_of_department">
+          <h3>aims and objectives</h3>
+          <ul>
+            <li>
+              1. To provide excellent graduates that will demonstrate growth in
+              careers related to Electrical, Electronic, Computer and
+              Telecommunication Engineering and become productive highly
+              qualified engineers.
+            </li>
+            <br />
+            <li>
+              2. To provide technically competent graduates to solve complex
+              problems in engineering and can adapt effectively in a
+              fast-changing environment.
+            </li>
+            <br />
+            <li>
+              3. To provide graduates who will engage in professional
+              development activities to adapt to evolving technical challenges
+              and career opportunities. <
+            </li>
+          </ul>
+        </div>
+        <div class="head_of_department">
+          <div class="HOD_profile">
+            <img
+              src="Asserts/head of department.jpg"
+              alt="Head of the department"
+            />
+            <p><span>Ing. Prof. Benjamin Asubam Weyori</span></p>
+          </div>
+          <div class="information_about_HOD">
+            <h4>Get to know your HOD.</h4>
+            <p>
+              The head of department of Computer and Electrical Engineering at
+              the University of Energy and Natural Resources (UENR) is
+              <span>Ing. Prof. Benjamin Asubam Weyori</span>. He holds a PhD, is
+              a PE-GHIE, and is a leader known for his student-centered approach
+              and interest in practical, hands-on student developement,
+              including initiatives like CCTV installation project.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div id="contact_us">
+        <div class="message_container">
+          <div class="contact_form">
+            <div class="title">
+              <h2>Lets hear from you</h2>
+            </div>
+            <form action="#">
+              <fieldset>
+                <legend><i>ELEESA</i></legend>
+                <label for="Name">Name</label><br />
+                <input type="text" id="Name" placeholder="Your name" />
+                <br />
+                <label for="email">Email</label>
+                <br />
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="example@yahoo.com"
+                  maxlength="30"
+                />
+                <br />
+                <label for="message_subject">Subject</label><br />
+                <input
+                  type="text"
+                  id="message_subject"
+                  placeholder="Message subject"
+                  maxlength="50"
+                /><br />
+                <label for="message">Message</label>
+                <br />
+                <textarea
+                  name="message"
+                  id="message"
+                  maxlength="1000"
+                  placeholder="Leave your message here..."
+                ></textarea>
+              </fieldset>
+            </form>
+          </div>
+
+          <div class="form_submission">
+            <a href="#">Send »</a>
+          </div>
+        </div>
+
+        <div class="department_location">
+          <div class="contact_info">
+            <h2>Contact Information</h2>
+            <div class="email_address">
+              <h3>Email</h3>
+              <p>info@eleesa.com</p>
+              <p>support@eleesa.com</p>
+            </div>
+            <div class="phone_contact">
+              <h3>Phone</h3>
+              <p>+233 55 922 0768</p>
+              <p>+233 55 922 0768</p>
+            </div>
+            <div class="office_location">
+              <h3>Office</h3>
+              <p>UENR main campus, Sunyani</p>
+              <p>School of engineering, lab 3</p>
+            </div>
+          </div>
+          <div class="working_hours">
+            <h3>Office Hours</h3>
+            <div class="office_opening">
+              <div class="working_days">
+                <p>Monday - Friday</p>
+                <p>Saturday</p>
+                <p>Sunday</p>
+              </div>
+              <div class="working_time">
+                <p>8:00Am - 5:00PM</p>
+                <p>10:00Am - 5:00PM</p>
+                <p>Closed</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <ul>
+        <li><p>&copy;Copyright 2025, ELEESA UENR</p></li>
+        <li><a href="#contact_us">Contact us</a></li>
+        <li><a href="#">Privacy & Policy</a></li>
+      </ul>
+    </footer>
+  </body>
+</html>

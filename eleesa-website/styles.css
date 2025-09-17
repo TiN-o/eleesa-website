@@ -1,0 +1,1017 @@
+:root {
+    --primaryborder_color: green;
+    --secondaryTextColor: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'poppins';
+    height: 100vh;
+    max-width: 768px;
+    /* max-width: 1024; */
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 768px;
+    height: 3rem;
+    background-color: #efefef;
+    padding: 2%;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+
+.logo img {
+    width: 3rem;
+    height: 3rem;
+    background-color: transparent;
+}
+
+.department_name h1 {
+    font-size: 25px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px rgb(0, 0, 0, 0.4);
+    -webkit-text-stroke: 1px var(--secondaryTextColor);
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+
+    li {
+        list-style: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: #000;
+        font-weight: bold;
+        font-size: 1.5rem;
+        transition-duration: 0.3s;
+
+        &:hover {
+            color: red;
+        }
+    }
+}
+
+/* MAIN CONTENT STYLING */
+
+main .container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    margin-top: 3rem;
+}
+
+/* LEFT HAND SIDE BAR STYLING */
+
+main .leftside-bar {
+    width: 60%;
+    height: 40rem;
+    background-image: linear-gradient(transparent, #000), url(Asserts/electrical_engineering_bacground.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 2rem;
+    padding: 0 10px;
+    /* margin-bottom: 1rem; */
+}
+
+.leftside-bar .introduction {
+    text-align: center;
+    font-size: 1rem;
+    text-transform: capitalize;
+    word-spacing: 2px;
+    color: var(--secondaryTextColor);
+
+}
+
+.leftside-bar .slogan h3 {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: var(--secondaryTextColor);
+}
+
+/* RIGHT HAND SIDE BAR STYLING */
+
+main .rightside-bar {
+    width: 40%;
+    height: 40rem;
+    background-image: linear-gradient(to right, #00000076, #948f8f8c);
+}
+
+.rightside_bar_content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-self: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    width: 90%;
+    height: 38rem;
+    /* border: #000 solid; */
+}
+
+
+.rightside-bar .heading h2 {
+    text-transform: uppercase;
+    font-size: 23px;
+    text-shadow: 2px 2px 8px;
+    -webkit-text-stroke: 1px var(--secondaryTextColor);
+    margin-bottom: 8px;
+    position: relative;
+    padding-top: 15px;
+}
+
+.heading h2::after {
+    content: '';
+    width: 60%;
+    height: 4px;
+    border-radius: 2px;
+    background-image: linear-gradient(to right, var(--secondaryTextColor), #0000006d, var(--secondaryTextColor));
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+}
+
+.heading h3 {
+    font-size: 14px;
+}
+
+
+.user_form form input,
+select {
+    color: #000;
+    text-indent: 10px;
+    width: 100%;
+    padding: 10px 0;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    margin: 3px 0;
+
+
+
+    &:focus {
+        outline: solid rgba(0, 0, 255, 0.671);
+        border: none;
+        background-color: rgba(9, 140, 248, 0.325);
+    }
+
+}
+
+.user_form form select option {
+    width: 5rem;
+    background-color: transparent;
+}
+
+.user_form form label {
+    padding-bottom: 3px;
+    color: #000;
+    font-weight: lighter;
+}
+
+
+/* BUTTON STYLING */
+.rightside_bar_content :last-child {
+    margin-bottom: 24px;
+}
+
+.button_submit a {
+    text-decoration: none;
+    color: var(--secondaryTextColor);
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: solid var(--secondaryTextColor);
+    padding: 1rem 4rem;
+    border-radius: 0 3rem 3rem;
+    transition: 0.4s linear;
+    outline: none;
+
+    &:hover {
+        color: #000;
+        border: solid #000;
+        box-shadow: 0 2px 5px;
+    }
+}
+
+
+
+/* SECTION FOR ABOUT US */
+
+
+
+#about_us {
+    /* border: solid #000; */
+    padding: 0 10px;
+    box-sizing: border-box;
+
+}
+
+.content_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: var(--primaryborder_color) 3px solid;
+    margin-top: 1rem;
+    height: 20rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgb(0, 0, 0, 0.5);
+}
+
+.content_container:hover {
+    transform: translateY(3px);
+    cursor: pointer;
+}
+
+.content_container h2 {
+    text-transform: uppercase;
+    font-size: 30px;
+}
+
+.content_container p {
+    text-align: center;
+}
+
+.aims_of_department {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 6px;
+    border: var(--primaryborder_color) 3px solid;
+    margin-top: 2rem;
+    height: 20rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgb(0, 0, 0, 0.5);
+}
+
+.aims_of_department:hover {
+    transform: translateY(3px);
+    cursor: pointer;
+}
+
+.aims_of_department h3 {
+    text-transform: uppercase;
+}
+
+.aims_of_department ul {
+    list-style-type: none;
+}
+
+.head_of_department {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    border: solid 3px var(--primaryborder_color);
+    padding: 20px 0;
+    margin: 30px 0;
+    box-shadow: 0 4px 10px rgb(0, 0, 0, 0.5);
+
+
+    span {
+        color: var(--primaryborder_color);
+        font-weight: bold;
+    }
+}
+
+.head_of_department:hover {
+    transform: translateY(3px);
+    cursor: pointer;
+}
+
+.HOD_profile {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    img {
+        width: 80%;
+        border-radius: 10px;
+    }
+}
+
+.information_about_HOD {
+    padding-top: 25px;
+    width: 60%;
+    text-align: center;
+}
+
+/* SECTION FOR CONTACTS */
+
+#contact_us {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 10px;
+
+}
+
+#contact_us .message_container {
+    width: 80%;
+    height: 35rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 15rem;
+    border: solid var(--primaryborder_color);
+    border-radius: 10px;
+}
+
+
+.title h2 {
+    text-transform: uppercase;
+    text-align: center;
+    text-shadow: 1px 1px 8px;
+    -webkit-text-stroke: 1px var(--secondaryTextColor);
+}
+
+
+.contact_form {
+    width: 80%;
+    height: 14rem;
+    padding-top: 15px;
+}
+
+
+
+.contact_form form {
+    padding: 0 20px;
+
+
+
+    input {
+        color: #000;
+        text-indent: 10px;
+        width: 100%;
+        padding: 10px 0;
+        border-radius: 5px;
+        outline: none;
+        border: none;
+
+
+
+        &:focus {
+            outline: solid rgba(0, 0, 255, 0.671);
+            border: none;
+            background-color: rgba(9, 140, 248, 0.325);
+        }
+    }
+}
+
+.contact_form form textarea {
+    color: #000;
+    text-indent: 10px;
+    width: 100%;
+    height: 5rem;
+    padding: 10px 0;
+    border-radius: 5px;
+    outline: none;
+    resize: none;
+
+
+    &:focus {
+        outline: solid rgba(0, 0, 255, 0.671);
+        border: none;
+        background-color: rgba(9, 140, 248, 0.325);
+    }
+}
+
+
+.contact_form fieldset {
+    border-radius: 5px;
+    border: solid var(--primaryborder_color);
+    padding: 10px;
+    background-image: linear-gradient(to right, var(--secondaryTextColor), #0000006d, var(--secondaryTextColor));
+
+
+    legend {
+        color: orangered;
+        font-size: 12px;
+        font-weight: bold;
+    }
+}
+
+
+#contact_us .form_submission a {
+    text-decoration: none;
+    color: blue;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: solid orangered;
+    padding: 1rem 4rem;
+    border-radius: 0 3rem 3rem;
+    transition: 0.4s linear;
+    outline: none;
+
+    &:hover {
+        color: #000;
+        border: solid #000;
+        box-shadow: 0 2px 5px;
+    }
+
+}
+
+#contact_us .department_location {
+    width: 80%;
+    height: 28rem;
+    background-color: #000000b6;
+    color: var(--secondaryTextColor);
+    font-family: 'poppins medium';
+    border: solid var(--primaryborder_color);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.working_hours .office_opening {
+    display: flex;
+    gap: 2rem;
+}
+
+
+/* DUES PAYMENT SECTION  */
+
+
+
+
+main .hero_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 5rem 0;
+}
+
+.hero_container .eleesa_portal {
+    h2 {
+        text-align: center;
+        font-size: 2rem;
+        text-transform: uppercase;
+        /* text-shadow: 1px 1px 8px; */
+        -webkit-text-stroke: 1px var(--secondaryTextColor)
+    }
+
+    p {
+        color: var(--secondaryTextColor);
+        text-align: center;
+    }
+}
+
+.hero_container .image_container {
+    width: 70%;
+    border: #000 solid;
+    height: 10rem;
+    background-image: linear-gradient(transparent, #000000d2), url(Asserts/computer_electrical_background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+.hero_container .form_container {
+    width: 70%;
+    height: 27rem;
+    /* border: #000 solid; */
+}
+
+.form_container form {
+    width: 100%;
+    /* border: solid red; */
+}
+
+
+.form_container form input,
+select {
+    color: #000;
+    text-indent: 10px;
+    width: 100%;
+    padding: 10px 0;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    margin: 8px 0;
+
+
+
+    &:focus {
+        outline: solid rgba(0, 0, 255, 0.671);
+        border: none;
+        background-color: rgba(9, 140, 248, 0.067);
+    }
+}
+
+.form_container form label {
+    color: var(--secondaryTextColor);
+}
+
+.form_container fieldset {
+    border: solid var(--primaryborder_color);
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(112, 128, 144, 0.699);
+    width: 100%;
+
+
+    legend {
+        color: blue;
+        font-size: 12px;
+        font-weight: bold;
+    }
+}
+
+.hero_container .notification p {
+    color: red;
+    font-weight: bold;
+}
+
+.hero_container .pay_dues_button {
+    margin-top: 2rem;
+}
+
+
+.hero_container .pay_dues_button a {
+    text-decoration: none;
+    color: blue;
+    font-size: 1rem;
+    font-weight: bold;
+    border: solid blue;
+    padding: 1rem 2rem;
+    border-radius: 0 3rem 3rem;
+    transition: 0.4s linear;
+    outline: none;
+
+    &:hover {
+        color: #000;
+        border: solid #000;
+        box-shadow: 0 2px 5px;
+    }
+}
+
+
+/* FOOTER STYLING */
+
+footer {
+    width: 100%;
+    height: 3rem;
+    background-color: #efefef;
+    padding-top: 10px;
+
+
+
+    ul {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    li {
+        list-style: none;
+        color: var(--primaryborder_color);
+    }
+
+    a {
+        text-decoration: none;
+        color: var(--primaryborder_color);
+    }
+}
+
+/* SCREEN SIZE OF 668PX */
+
+@media (max-width: 668px) {
+    header {
+        width: 100%;
+        padding: 5% 5%;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    .department_name h1 {
+        font-size: 25px;
+    }
+
+    .rightside-bar .heading h2 {
+        font-size: 20px;
+    }
+
+    .rightside_bar_content :last-child {
+        margin-bottom: 15px;
+    }
+}
+
+/* SCREEEN SIZE OF 426PX */
+
+@media (max-width: 426px) {
+
+
+    header {
+        padding: 5% 5%;
+        width: 100%;
+    }
+
+    .logo img {
+        width: 3rem;
+        height: 3.2rem;
+        padding-top: 5px;
+    }
+
+
+    nav ul {
+        gap: 8px;
+
+        a {
+            font-size: 15px;
+        }
+    }
+
+    .department_name h1 {
+        font-size: 20px;
+        letter-spacing: 3px;
+        text-shadow: 2px 2px rgb(0, 0, 0, 0.4);
+        -webkit-text-stroke: 1px var(--secondaryTextColor);
+    }
+
+    main .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+
+
+    main .leftside-bar {
+        width: 100%;
+        height: 25rem;
+        gap: 4rem;
+    }
+
+
+    .leftside-bar .introduction {
+        font-size: 13px;
+    }
+
+    .slogan h3 {
+        font-size: .1px;
+    }
+
+
+    main .rightside-bar {
+        width: 100%;
+        height: 40rem;
+    }
+
+
+    .user_form form input,
+    select {
+        width: 100%;
+        padding: 10px 0;
+
+    }
+
+
+    .aims_of_department,
+    .content_container {
+
+        height: 30rem;
+    }
+
+
+    .HOD_profile {
+        width: 100%;
+
+        img {
+            width: 70%;
+        }
+    }
+
+    .information_about_HOD {
+        width: 100%;
+    }
+
+
+    .contact_form form {
+        padding: 0;
+
+    }
+
+
+    .department_location p {
+        font-size: 14px;
+    }
+
+    .hero_container .eleesa_portal {
+        h2 {
+            font-size: 1.5rem;
+        }
+
+        p {
+            font-size: 14px;
+        }
+    }
+
+    .form_container form label {
+        font-size: 15px;
+    }
+
+    .form_container fieldset {
+
+        legend {
+            font-size: 10px;
+        }
+    }
+
+    .notification p {
+        font-size: 15px;
+    }
+
+
+    .hero_container .pay_dues_button a {
+        padding: 0.5rem 2rem;
+        font-size: 12px;
+    }
+
+
+    footer {
+
+        p,
+        a {
+            font-size: 12px;
+        }
+    }
+}
+
+
+/* SCREEN SIZE OF 376PX */
+
+@media (max-width: 376px) {
+    header {
+        width: 100%;
+        height: 3.2rem;
+        padding: 5% 5%;
+    }
+
+    .logo img {
+        width: 3rem;
+        height: 3.2rem;
+        padding-top: 5px;
+    }
+
+
+    nav ul {
+        gap: 8px;
+
+
+        a {
+
+            font-size: 15px;
+        }
+    }
+
+    .department_name h1 {
+        font-size: 18px;
+        letter-spacing: 3px;
+        text-shadow: 2px 2px rgb(0, 0, 0, 0.4);
+        -webkit-text-stroke: 1px var(--secondaryTextColor);
+    }
+
+    .leftside-bar .introduction {
+        font-size: 13px;
+    }
+
+    .slogan h3 {
+        font-size: .1px;
+    }
+
+    .contact_form form {
+        padding: 0;
+
+    }
+
+
+    #contact_us .form_submission a {
+        padding: .5rem 2rem;
+    }
+
+
+    .department_location p {
+        font-size: 12px;
+    }
+
+
+    .hero_container .eleesa_portal {
+        h2 {
+            font-size: 1.3rem;
+        }
+
+        p {
+            font-size: 13px;
+        }
+    }
+
+    .form_container form label {
+        font-size: 13px;
+    }
+
+    .form_container fieldset {
+
+        legend {
+            font-size: 10px;
+        }
+    }
+
+    .notification p {
+        font-size: 13px;
+    }
+
+
+    .hero_container .pay_dues_button a {
+        padding: 0.5rem 2rem;
+        font-size: 12px;
+    }
+
+    footer {
+
+        padding: 10px 4px;
+
+        p,
+        a {
+            font-size: 9px;
+        }
+    }
+}
+
+/* SCREEN SIZE OF 322PX */
+
+@media (max-width:322px) {
+
+    header {
+        width: 100%;
+        height: 3.2rem;
+        padding: 5% 3%;
+    }
+
+    .logo img {
+        width: 2.5rem;
+        height: 3.2rem;
+        padding-top: 5px;
+    }
+
+
+    nav ul {
+        gap: 10px;
+
+
+        a {
+            font-size: 10px;
+
+        }
+    }
+
+    .department_name h1 {
+        font-size: 18px;
+    }
+
+    .leftside-bar .introduction {
+        gap: 2rem;
+        justify-content: flex-rnd;
+
+        h2 {
+            font-size: 18px;
+        }
+
+        .slogan h3 {
+            font-size: 4px;
+        }
+    }
+
+    .user_form form input,
+    select {
+        width: 100%;
+        padding: 10px 0;
+
+    }
+
+
+    .aims_of_department,
+    .content_container {
+
+        height: 35rem;
+    }
+
+    .head_of_department {
+        padding: 3px;
+    }
+
+    .HOD_profile {
+        width: 100%;
+
+        img {
+            width: 70%;
+        }
+
+        p {
+            text-align: center;
+        }
+    }
+
+    .information_about_HOD {
+        width: 100%;
+    }
+
+    .message_container .title h2 {
+        text-transform: uppercase;
+        text-shadow: 1px 1px 8px;
+        -webkit-text-stroke: 1px #fff;
+        text-align: center;
+    }
+
+    .contact_form form {
+        padding: 0;
+    }
+
+    #contact_us .form_submission a {
+        padding: .5rem 2rem;
+    }
+
+    .contact_info h2 {
+        font-size: 1.3rem;
+    }
+
+    .department_location h3 {
+        font-size: 1rem;
+    }
+
+    .department_location p {
+        font-size: 10px;
+    }
+
+
+    .hero_container .eleesa_portal {
+        h2 {
+            font-size: 1.2rem;
+        }
+
+        p {
+            font-size: 12px;
+        }
+    }
+
+    .form_container form label {
+        font-size: 13px;
+    }
+
+    .form_container fieldset {
+
+        legend {
+            font-size: 10px;
+        }
+    }
+
+    .notification p {
+        font-size: 12px;
+    }
+
+
+    .hero_container .pay_dues_button a {
+        padding: 0.5rem 2rem;
+        font-size: 10px;
+    }
+
+
+    footer {
+        padding: 10px 4px;
+
+        p,
+        a {
+            font-size: 7px;
+        }
+    }
+}

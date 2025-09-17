@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dues Payment</title>
+    <link rel="icon" type="image" href="Asserts/ELEESA_LOGO.jpeg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="Asserts/ELEESA_LOGO.jpeg" alt="" />
+      </div>
+      <div class="department_name">
+        <h1>ELEESA UENR</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">Me</a></li>
+          <li><a href="#">Transactions</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div class="hero_container">
+        <div class="image_container">
+          <div class="eleesa_portal">
+            <h2>eleesa dues portal</h2>
+            <p>
+              Paying your dues grants you the opportunity to exclussive events
+            </p>
+          </div>
+        </div>
+        <div class="form_container">
+          <form action="#">
+            <fieldset>
+              <legend><i>ELEESA DUES</i></legend>
+              <label for="email">Email</label><br />
+              <input type="email" placeholder="example@yahoo.com" required />
+              <br />
+              <label for="Amount">Amount</label><br />
+              <select name="Amount" id="Amount" required>
+                <option value="select Amount">Select Amount</option>
+                <option value="GH50.00">GH₵50.00 (half)</option>
+                <br />
+                <option value="GH100.00">GH₵100.00 (full)</option>
+              </select>
+              <br />
+              <label for="payment_type">Payment type</label><br />
+              <select name="payment type" id="payment_type">
+                <option value="Select payment type">Select payment type</option>
+                <br />
+                <option value="Dues">Dues</option>
+                <br />
+                <option value="T-shirt">T-shirt</option>
+              </select>
+              <br />
+              <label for="payment_method">Payment method</label><br />
+              <select name="payment_method" id="payment_method">
+                <option value="select payment method">
+                  Select payment method
+                </option>
+                <option value="Mobile money">Mobile Money</option>
+                <br />
+                <option value="Bank" disabled>Bank Transaction</option>
+              </select>
+              <br />
+              <label for="mobile_money number">Contact</label><br />
+              <input
+                type="tel"
+                id="mobile_money number"
+                placeholder="024*****36"
+                maxlength="10"
+              />
+            </fieldset>
+          </form>
+        </div>
+        <div class="notification">
+          <p>Note: dues payed are not refundable</p>
+        </div>
+        <div class="pay_dues_button">
+          <a href="#" onclick="alert('Dues payment succesful')"
+            >Proceed to Payment »</a
+          >
+        </div>
+      </div>
+    </main>
+    <footer>
+      <ul>
+        <li><p>&copy;Copyright 2025, ELEESA UENR</p></li>
+        <li><a href="#contact_us">Contact us</a></li>
+        <li><a href="#">Privacy & Policy</a></li>
+      </ul>
+    </footer>
+  </body>
+</html>
